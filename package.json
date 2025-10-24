@@ -1,0 +1,29 @@
+{
+  "name": "spam-email-detector-extension",
+  "version": "1.0.0",
+  "description": "A Brave/Chrome extension that detects spam emails using association rule mining and text mining techniques.",
+  "main": "background.js",
+  "scripts": {
+    "test": "echo \"No automated tests included\"",
+    "generate-rules": "python generate_rules.py"
+  },
+  "keywords": [
+    "spam-detection",
+    "email-security",
+    "association-rules",
+    "market-basket-analysis",
+    "chrome-extension",
+    "brave-extension"
+  ],
+  "author": "Spam Detection Extension",
+  "license": "MIT",
+  "dependencies": {
+    "pandas": "^1.5.0",
+    "mlxtend": "^0.22.0"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/spam-email-detector-extension.git"
+  }
+}

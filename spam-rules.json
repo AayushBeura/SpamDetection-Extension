@@ -1,0 +1,820 @@
+[
+  {
+    "antecedent": [
+      "lottery",
+      "prize"
+    ],
+    "support": 0.3,
+    "confidence": 0.95,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "lottery",
+      "winner"
+    ],
+    "support": 0.28,
+    "confidence": 0.94,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "winner",
+      "cash"
+    ],
+    "support": 0.25,
+    "confidence": 0.93,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "congratulations",
+      "won",
+      "prize"
+    ],
+    "support": 0.19,
+    "confidence": 0.93,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "claim",
+      "money"
+    ],
+    "support": 0.28,
+    "confidence": 0.92,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "viagra",
+      "cheap"
+    ],
+    "support": 0.26,
+    "confidence": 0.92,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "click",
+      "verify",
+      "account"
+    ],
+    "support": 0.18,
+    "confidence": 0.92,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "claim",
+      "prize"
+    ],
+    "support": 0.27,
+    "confidence": 0.91,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "bank",
+      "details"
+    ],
+    "support": 0.22,
+    "confidence": 0.91,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "bitcoin",
+      "investment"
+    ],
+    "support": 0.24,
+    "confidence": 0.91,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "virus",
+      "detected"
+    ],
+    "support": 0.25,
+    "confidence": 0.91,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "urgent",
+      "action",
+      "required"
+    ],
+    "support": 0.2,
+    "confidence": 0.91,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "winner",
+      "selected",
+      "claim"
+    ],
+    "support": 0.17,
+    "confidence": 0.91,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "bank",
+      "account"
+    ],
+    "support": 0.24,
+    "confidence": 0.9,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "prize",
+      "selected"
+    ],
+    "support": 0.2,
+    "confidence": 0.9,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "urgent",
+      "action"
+    ],
+    "support": 0.2,
+    "confidence": 0.9,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "computer",
+      "infected"
+    ],
+    "support": 0.23,
+    "confidence": 0.9,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "limited",
+      "time",
+      "offer"
+    ],
+    "support": 0.17,
+    "confidence": 0.9,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "claim",
+      "free",
+      "gift"
+    ],
+    "support": 0.18,
+    "confidence": 0.9,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "urgent",
+      "required"
+    ],
+    "support": 0.19,
+    "confidence": 0.89,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "expire",
+      "hours"
+    ],
+    "support": 0.18,
+    "confidence": 0.89,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "verify",
+      "account"
+    ],
+    "support": 0.19,
+    "confidence": 0.89,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "free",
+      "gift"
+    ],
+    "support": 0.21,
+    "confidence": 0.89,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "crypto",
+      "guaranteed"
+    ],
+    "support": 0.22,
+    "confidence": 0.89,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "package",
+      "delivery"
+    ],
+    "support": 0.23,
+    "confidence": 0.89,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "act",
+      "now",
+      "expires"
+    ],
+    "support": 0.16,
+    "confidence": 0.89,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "verify",
+      "identity",
+      "immediately"
+    ],
+    "support": 0.16,
+    "confidence": 0.89,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "immediately",
+      "respond"
+    ],
+    "support": 0.17,
+    "confidence": 0.88,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "verify",
+      "identity"
+    ],
+    "support": 0.18,
+    "confidence": 0.88,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "congratulations",
+      "selected"
+    ],
+    "support": 0.18,
+    "confidence": 0.88,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "pills",
+      "online"
+    ],
+    "support": 0.23,
+    "confidence": 0.88,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "wire",
+      "transfer"
+    ],
+    "support": 0.21,
+    "confidence": 0.88,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "loan",
+      "approved"
+    ],
+    "support": 0.22,
+    "confidence": 0.88,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "tax",
+      "refund"
+    ],
+    "support": 0.22,
+    "confidence": 0.88,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "immediately",
+      "reply"
+    ],
+    "support": 0.16,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "confirm",
+      "identity"
+    ],
+    "support": 0.16,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "congratulations",
+      "winner"
+    ],
+    "support": 0.17,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "limited",
+      "offer"
+    ],
+    "support": 0.19,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "trading",
+      "profit"
+    ],
+    "support": 0.21,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "security",
+      "alert"
+    ],
+    "support": 0.22,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "debt",
+      "consolidation"
+    ],
+    "support": 0.2,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "earn",
+      "daily"
+    ],
+    "support": 0.2,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "shipment",
+      "failed"
+    ],
+    "support": 0.21,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "irs",
+      "notice"
+    ],
+    "support": 0.2,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "subscription",
+      "expired"
+    ],
+    "support": 0.21,
+    "confidence": 0.87,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "suspend",
+      "account"
+    ],
+    "support": 0.15,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "limited",
+      "time"
+    ],
+    "support": 0.18,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "click",
+      "here"
+    ],
+    "support": 0.17,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "reply",
+      "details"
+    ],
+    "support": 0.18,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "cryptocurrency",
+      "returns"
+    ],
+    "support": 0.19,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "pharmacy",
+      "prescription"
+    ],
+    "support": 0.2,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "microsoft",
+      "support"
+    ],
+    "support": 0.2,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "single",
+      "nearby"
+    ],
+    "support": 0.2,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "seo",
+      "services"
+    ],
+    "support": 0.21,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "work",
+      "home"
+    ],
+    "support": 0.21,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "government",
+      "grant"
+    ],
+    "support": 0.19,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "renewal",
+      "payment"
+    ],
+    "support": 0.2,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "security",
+      "breach"
+    ],
+    "support": 0.19,
+    "confidence": 0.86,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "suspended",
+      "account"
+    ],
+    "support": 0.14,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "click",
+      "link"
+    ],
+    "support": 0.16,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "investment",
+      "opportunity"
+    ],
+    "support": 0.16,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "provide",
+      "information"
+    ],
+    "support": 0.17,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "forex",
+      "guaranteed"
+    ],
+    "support": 0.18,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "ceo",
+      "urgent"
+    ],
+    "support": 0.17,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "refund",
+      "pending"
+    ],
+    "support": 0.19,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "ranking",
+      "guaranteed"
+    ],
+    "support": 0.19,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "credit",
+      "score"
+    ],
+    "support": 0.19,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "income",
+      "guaranteed"
+    ],
+    "support": 0.19,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "parcel",
+      "waiting"
+    ],
+    "support": 0.19,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "membership",
+      "suspended"
+    ],
+    "support": 0.19,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "unusual",
+      "activity"
+    ],
+    "support": 0.2,
+    "confidence": 0.85,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "guaranteed",
+      "returns"
+    ],
+    "support": 0.15,
+    "confidence": 0.84,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "send",
+      "details"
+    ],
+    "support": 0.16,
+    "confidence": 0.84,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "medication",
+      "discount"
+    ],
+    "support": 0.19,
+    "confidence": 0.84,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "lonely",
+      "meet"
+    ],
+    "support": 0.18,
+    "confidence": 0.84,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "website",
+      "traffic"
+    ],
+    "support": 0.18,
+    "confidence": 0.84,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "mortgage",
+      "rates"
+    ],
+    "support": 0.18,
+    "confidence": 0.84,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "customs",
+      "fees"
+    ],
+    "support": 0.18,
+    "confidence": 0.84,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "insurance",
+      "quote"
+    ],
+    "support": 0.18,
+    "confidence": 0.84,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "earn",
+      "money"
+    ],
+    "support": 0.17,
+    "confidence": 0.83,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "randomly",
+      "selected"
+    ],
+    "support": 0.15,
+    "confidence": 0.83,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "vendor",
+      "updated"
+    ],
+    "support": 0.16,
+    "confidence": 0.83,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "dating",
+      "profile"
+    ],
+    "support": 0.17,
+    "confidence": 0.83,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "password",
+      "reset"
+    ],
+    "support": 0.18,
+    "confidence": 0.83,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "international",
+      "lottery"
+    ],
+    "support": 0.14,
+    "confidence": 0.82,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "invoice",
+      "payment"
+    ],
+    "support": 0.18,
+    "confidence": 0.82,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "leads",
+      "generate"
+    ],
+    "support": 0.17,
+    "confidence": 0.82,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "health",
+      "coverage"
+    ],
+    "support": 0.17,
+    "confidence": 0.82,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "forfeiture",
+      "winnings"
+    ],
+    "support": 0.13,
+    "confidence": 0.81,
+    "spam_ham_ratio": 999.0
+  },
+  {
+    "antecedent": [
+      "job",
+      "offer"
+    ],
+    "support": 0.17,
+    "confidence": 0.81,
+    "spam_ham_ratio": 999.0
+  }
+]

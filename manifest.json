@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Spam Email Detector",
+  "version": "1.0",
+  "description": "Detects spam emails using association rule mining",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "options_page": "options.html",
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://outlook.live.com/*",
+    "https://outlook.office365.com/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["spam-rules.json", "jspdf.min.js"],
+      "matches": ["https://mail.google.com/*", "https://outlook.live.com/*"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://outlook.live.com/*"
+      ],
+      "js": ["apriori.js", "tactics-knowledge.js", "report-generator.js", "csv-generator.js", "content.js"],
+      "css": ["animations.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
